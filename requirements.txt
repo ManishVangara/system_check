@@ -1,4 +1,11 @@
 ## Core dependencies for the application
 
+# Server-side API
 fastapi
 uvicorn
+pydantic
+
+# Client executable
+requests
+urllib3
+certifi
