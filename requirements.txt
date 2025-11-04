@@ -1,0 +1,4 @@
+## Core dependencies for the application
+
+fastapi
+uvicorn
