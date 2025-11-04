@@ -17,6 +17,8 @@ env/
 # PyInstaller
 *.manifest
 *.spec
+!system_check_client.spec
+!system_check_fixed_api.spec
 
 # Logs
 *.log
