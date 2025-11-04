@@ -1,0 +1,5 @@
+## Build dependencies for creating installers
+
+fastapi
+uvicorn
+pyinstaller>=5.0

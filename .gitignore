@@ -1,0 +1,41 @@
+# Build outputs
+build/
+dist/
+*.spec.backup
+installers/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+venv/
+env/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+pkg_root/
+pkg_scripts/
+*.rpm
+*.deb
+*.pkg
+*.exe (except installers)
+*.tar.gz

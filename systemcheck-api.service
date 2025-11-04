@@ -1,0 +1,16 @@
+[Unit]
+Description=System Check API Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/systemcheck-api
+ExecStart=/opt/systemcheck-api/SystemCheckAPI
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
